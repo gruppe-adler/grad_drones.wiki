@@ -19,4 +19,4 @@ There are some demonstration videos that show most of the features and how to us
 
 # trigger `ACE_Explosives` on impact
 [ACE_Explosives](https://ace3.acemod.org/wiki/feature/explosives) require some extra steps to explode on impact:
-- [trigger ACE_Explosives on impact](../trigger-ACE_Explosives-on-impact)
+- [trigger ACE_Explosives on impact](./trigger-ACE_Explosives-on-impact)
